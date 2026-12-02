@@ -86,7 +86,7 @@ all three arms are re-scored against the same mapping files:
 
 ```
 python parse_baseline.py <tool> evaluate   # DeepSeek-V3
-python parse.py          <tool> evaluate   # GPT-Sol-6.1
+python parse_gpt.py          <tool> evaluate   # GPT-Sol-6.1
 python parse_claude.py   <tool> evaluate   # Claude-Opus-5.5
 ```
 

@@ -44,3 +44,26 @@ that ships with PySASTBench reproduces every published figure exactly.
 Reproduction required four corrections to the published artifact; see
 `cwemapping-additions.md` and the repository README.
 
+## Modified upstream files
+
+Every file in `patches/` is a modified copy of a file in PySASTBench.
+
+| File in `patches/` | Upstream path |
+|---|---|
+| `Dockerfile.bandit` | `SASTTools/Bandit/Dockerfile` |
+| `Dockerfile.bearer` | `SASTTools/Bearer/Dockerfile` |
+| `Dockerfile.codeql` | `SASTTools/CodeQL/Dockerfile` |
+| `Dockerfile.devskim` | `SASTTools/DevSkim/Dockerfile` |
+| `Dockerfile.dlint` | `SASTTools/Dlint/Dockerfile` |
+| `Dockerfile.semgrep` | `SASTTools/Semgrep/Dockerfile` |
+| `SASTs_Bandit.py` | `scripts/evaluate/SASTs/Bandit.py` |
+| `SASTs_Bearer.py` | `scripts/evaluate/SASTs/Bearer.py` |
+| `SASTs_Codeql.py` | `scripts/evaluate/SASTs/Codeql.py` |
+| `SASTs_DevSkim.py` | `scripts/evaluate/SASTs/DevSkim.py` |
+| `SASTs_Semgrep.py` | `scripts/evaluate/SASTs/Semgrep.py` |
+| `evaluate_gpt.py`, `parse_gpt.py` | `scripts/evaluate/Synthetic/evaluate.py`, `parse.py` — GPT-Sol 6.1 arm |
+| `evaluate_claude.py`, `parse_claude.py` | `scripts/evaluate/Synthetic/` — Claude Opus 5.5 arm |
+| `evaluate_baseline.py`, `parse_baseline.py` | `scripts/evaluate/Synthetic/` — DeepSeek-V3 baseline arm |
+| `CWEMapping-snapshot/` | `CWEMapping/` |
+
+`scripts/evaluate/SASTs/Dlint.py` was not modified.
